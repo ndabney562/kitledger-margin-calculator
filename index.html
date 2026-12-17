@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KitLedger Maker Margin, Bundle & Wholesale Pricing Calculator</title>
+  <meta name="description" content="Free offline maker pricing calculator for Shopify sellers. Compute landed COGS, wholesale (50% keystone) vs. DTC retail margins, and multi-SKU bundle profitability." />
 <style>
   :root {
     --bg: #f6f8f7;
@@ -385,6 +386,44 @@
   }
   .footer-cta a:hover { background: var(--brand-dark); }
 </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "KitLedger Maker Margin, Bundle & Wholesale Pricing Calculator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How should small-batch makers price wholesale vs. direct-to-consumer (DTC)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most makers target at least a 50% gross margin on wholesale (2x landed COGS) and 70\u201375% on DTC retail (4x COGS) so Shopify fees, shipping materials, and promotions don't wipe out profit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator include packaging and Shopify payment fees?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes\u2014enter raw materials, packaging, labor, and transaction fees to see true unit COGS, wholesale break-even, and bundle margin side by side."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -572,7 +611,12 @@
       <p><strong>Need live BOM stock deduction &amp; reorder POs inside Shopify?</strong> Pair this pricing sheet with our free <a href="https://ndabney562.github.io/kitledger-bom-calculator/" target="_blank" rel="noopener" style="background:transparent;color:var(--brand-dark);padding:0;text-decoration:underline;">KitLedger BOM &amp; Reorder Point Calculator</a>.</p>
       <a href="https://ndabney562.github.io/kitledger-bom-calculator/" target="_blank" rel="noopener">Open BOM Reorder Calculator</a>
     </section>
-  </main>
+  
+  <section aria-label="Frequently Asked Questions" style="max-width:1040px;margin:24px auto 0;padding:0 16px;">
+    <h2 style="font-size:1.05rem;margin:0 0 12px;">Frequently Asked Questions</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;"><div style="background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.22);border-radius:12px;padding:14px 16px;"><h3 style="margin:0 0 6px;font-size:0.95rem;">How should small-batch makers price wholesale vs. direct-to-consumer (DTC)?</h3><p style="margin:0;font-size:0.86rem;opacity:0.85;line-height:1.5;">Most makers target at least a 50% gross margin on wholesale (2x landed COGS) and 70–75% on DTC retail (4x COGS) so Shopify fees, shipping materials, and promotions don't wipe out profit.</p></div><div style="background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.22);border-radius:12px;padding:14px 16px;"><h3 style="margin:0 0 6px;font-size:0.95rem;">Does this calculator include packaging and Shopify payment fees?</h3><p style="margin:0;font-size:0.86rem;opacity:0.85;line-height:1.5;">Yes—enter raw materials, packaging, labor, and transaction fees to see true unit COGS, wholesale break-even, and bundle margin side by side.</p></div></div>
+  </section>
+</main>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
